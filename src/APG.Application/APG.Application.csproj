@@ -5,6 +5,16 @@
     <ProjectReference Include="..\APG.Contracts\APG.Contracts.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Behaviors\" />
+    <Folder Include="Interfaces\" />
+    <Folder Include="Mappings\" />
+    <Folder Include="Payments\Commands\" />
+    <Folder Include="Payments\Handlers\" />
+    <Folder Include="Payments\Queries\" />
+    <Folder Include="Payments\Validators\" />
+  </ItemGroup>
+
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>

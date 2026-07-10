@@ -6,6 +6,16 @@
     <ProjectReference Include="..\APG.SharedKernel\APG.SharedKernel.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Caching\" />
+    <Folder Include="Gateways\Pasargad\" />
+    <Folder Include="Messaging\" />
+    <Folder Include="Persistence\Configurations\" />
+    <Folder Include="Persistence\DbContexts\" />
+    <Folder Include="Persistence\Migrations\" />
+    <Folder Include="Services\" />
+  </ItemGroup>
+
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
