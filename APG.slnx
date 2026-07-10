@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/APG.Application/APG.Application.csproj" />
+    <Project Path="src/APG.Contracts/APG.Contracts.csproj" />
+    <Project Path="src/APG.Domain/APG.Domain.csproj" />
+    <Project Path="src/APG.Infrastructure/APG.Infrastructure.csproj" />
+    <Project Path="src/APG.SharedKernel/APG.SharedKernel.csproj" />
+    <Project Path="src/APG.Web/APG.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/APG.IntegrationTests/APG.IntegrationTests.csproj" />
+    <Project Path="tests/APG.UnitTests/APG.UnitTests.csproj" />
+  </Folder>
+</Solution>
